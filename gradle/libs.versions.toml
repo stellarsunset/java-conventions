@@ -7,7 +7,9 @@ auto-semver = "2.0.0"
 auto-publish = "0.0.14"
 
 errorprone-core = "2.50.0"
-nullaway-core = "0.12.7"
+# Must be >= 0.13.2: Error Prone 2.50.0 removed com.google.errorprone.predicates.type.DescendantOf,
+# which NullAway referenced directly until 0.13.2 switched to TypePredicates.isDescendantOf
+nullaway-core = "0.14.2"
 google-java-format = "1.27.0"
 checkstyle = "10.26.1"
 
